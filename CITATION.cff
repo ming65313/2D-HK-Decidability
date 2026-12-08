@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you find these research notes helpful, you can cite them as below."
+title: "Decidability and Complexity of Two-Dimensional Hybrid Product Logics (Research Notes)"
+authors:
+  - family-names: "Lu"
+    given-names: "Mingzheng"
+date-released: 2026-12-08
+url: "https://github.com/ming65313/2D-HK-Decidability"
