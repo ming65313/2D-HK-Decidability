@@ -53,6 +53,6 @@ Both notes are unrefereed working manuscripts shared openly for reference. If yo
   author       = {Mingzheng Lu},
   title        = {Decidability and Complexity of Two-Dimensional Hybrid Product Logics (Research Notes)},
   year         = {2026},
-  howpublished = {\url{[https://github.com/YOUR_USERNAME/YOUR_REPO_NAME](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME)}},
+  url          = {https://github.com/ming65313/2D-HK-Decidability},
   note         = {Working research notes (Note 1: Basic 2D-HK; Note 2: KTDB45 Classification)}
 }
