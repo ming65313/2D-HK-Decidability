@@ -50,9 +50,10 @@ Both notes are unrefereed working manuscripts shared openly for reference. If yo
 
 ```bibtex
 @misc{Lu2026_2DHK,
-  author       = {Mingzheng Lu},
-  title        = {Decidability and Complexity of Two-Dimensional Hybrid Product Logics (Research Notes)},
+  author       = {Lu, Mingzheng},
+  title        = {{Decidability and Complexity of Two-Dimensional Hybrid Product Logics (Research Notes)}},
   year         = {2026},
+  howpublished = {GitHub repository},
   url          = {https://github.com/ming65313/2D-HK-Decidability},
   note         = {Working research notes (Note 1: Basic 2D-HK; Note 2: KTDB45 Classification)}
 }
